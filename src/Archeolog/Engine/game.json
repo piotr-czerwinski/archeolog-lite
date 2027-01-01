@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "radius": 3,
+    "mountains": 7,
+    "treasureDistance": 3,
+    "hotUpTo": 1,
+    "warmUpTo": 3
+  },
+  "pace": {
+    "botDecision": "00:00:00.6",
+    "event": "00:00:00.5"
+  }
+}

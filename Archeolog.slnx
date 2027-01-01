@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Archeolog/Archeolog.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Archeolog.Tests/Archeolog.Tests.csproj" />
+  </Folder>
+  <Folder Name="/files/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>
