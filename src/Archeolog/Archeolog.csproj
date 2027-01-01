@@ -1,0 +1,14 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+  <PropertyGroup>
+    <!-- Repeated from Directory.Build.props: the editor of Godot does not look there and would add its own version -->
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>Archeolog</RootNamespace>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <!-- Godot frees the nodes of a scene together with their parent, so nobody disposes them -->
+    <NoWarn>$(NoWarn);CA2213</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Engine/game.json" LogicalName="game.json" />
+    <InternalsVisibleTo Include="Archeolog.Tests" />
+  </ItemGroup>
+</Project>

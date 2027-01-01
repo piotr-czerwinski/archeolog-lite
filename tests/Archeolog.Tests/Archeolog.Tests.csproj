@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Tests are short, so they do not pass the test's cancellation token everywhere -->
+    <NoWarn>$(NoWarn);xUnit1051</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <ProjectReference Include="../../src/Archeolog/Archeolog.csproj" />
+    <Using Include="Xunit" />
+    <Content Include="Samples/*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,38 @@
+ScanMade { PlayerId = 0, Tile = -3,0 }
+ScanMade { PlayerId = 1, Tile = 3,0 }
+TileRevealed { PlayerId = 0, Tile = -2,-1, Terrain = Mountains }
+TileRevealed { PlayerId = 1, Tile = 3,-1, Terrain = Plains }
+PawnMoved { PlayerId = 1, To = 3,-1 }
+PredatorMoved { To = 0,-1 }
+TileRevealed { PlayerId = 0, Tile = -2,0, Terrain = Plains }
+PawnMoved { PlayerId = 0, To = -2,0 }
+ScanMade { PlayerId = 1, Tile = 3,-1 }
+PredatorMoved { To = -1,-1 }
+TileRevealed { PlayerId = 0, Tile = -2,1, Terrain = Plains }
+PawnMoved { PlayerId = 0, To = -2,1 }
+TileRevealed { PlayerId = 1, Tile = 2,-1, Terrain = Plains }
+PawnMoved { PlayerId = 1, To = 2,-1 }
+PredatorMoved { To = -2,0 }
+TileRevealed { PlayerId = 0, Tile = -2,2, Terrain = Plains }
+PawnMoved { PlayerId = 0, To = -2,2 }
+ScanMade { PlayerId = 1, Tile = 2,-1 }
+PredatorMoved { To = -2,1 }
+TileRevealed { PlayerId = 0, Tile = -2,3, Terrain = Plains }
+PawnMoved { PlayerId = 0, To = -2,3 }
+TileRevealed { PlayerId = 1, Tile = 1,0, Terrain = Mountains }
+PredatorMoved { To = -2,2 }
+TileRevealed { PlayerId = 0, Tile = -1,2, Terrain = Plains }
+PawnMoved { PlayerId = 0, To = -1,2 }
+TileRevealed { PlayerId = 1, Tile = 2,-2, Terrain = Plains }
+PawnMoved { PlayerId = 1, To = 2,-2 }
+PredatorMoved { To = -1,2 }
+PawnCaught { PlayerId = 0, Tile = -1,2 }
+PredatorMoved { To = 0,0 }
+TileRevealed { PlayerId = 0, Tile = -3,1, Terrain = Mountains }
+TileRevealed { PlayerId = 1, Tile = 2,-3, Terrain = Plains }
+PawnMoved { PlayerId = 1, To = 2,-3 }
+PredatorMoved { To = 0,-1 }
+PawnMoved { PlayerId = 0, To = -2,0 }
+TileRevealed { PlayerId = 1, Tile = 1,-3, Terrain = Plains }
+PawnMoved { PlayerId = 1, To = 1,-3 }
+TreasureFound { PlayerId = 1, Tile = 1,-3 }
